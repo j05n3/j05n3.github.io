@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome</title>
+    <style>
+        /* This ensures the page takes up the full window height */
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            background-color: #000000; /* Dark background to make the image pop */
+        }
+
+        /* Flexbox is used here to center the content perfectly */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Styling the image */
+        img {
+            max-width: 90%;       /* Ensures image doesn't overflow on small screens */
+            max-height: 90vh;     /* Ensures image fits within the vertical height */
+            height: auto;         /* Maintains aspect ratio */
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5); /* Adds a subtle drop shadow */
+            border-radius: 8px;   /* Slightly rounds the corners */
+        }
+    </style>
+</head>
+<body>
+
+    <img src="/hello.png" alt="Landing Page Image">
+
+</body>
+</html>
